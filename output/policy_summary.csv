@@ -1,0 +1,5 @@
+policy,avg_turnaround,avg_tardiness,urgent_avg_tardiness,weighted_tardiness,utilization,makespan
+fcfs,107.517,63.409,72.071,9404.606,0.842,387.757
+rl,108.895,64.706,51.931,8504.97,0.847,385.396
+spt,93.411,54.909,126.934,11403.165,0.841,388.321
+urgent,109.616,65.472,41.994,8076.163,0.846,385.96
